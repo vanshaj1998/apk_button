@@ -1,0 +1,17 @@
+{
+  "name": "volumouse-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Authenticated WebSocket relay for VolumeMouse",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
